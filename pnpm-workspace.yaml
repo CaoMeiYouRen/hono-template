@@ -4,7 +4,7 @@ overrides:
   form-data: ^4.0.6
   compare-func: ^2.0.0
   js-yaml: ^4.3.2
-  tar: ^7.5.18
+  tar: ^7.5.24
   "@conventional-changelog/git-client": ^2.5.1
   glob: ^11.1.0
   undici: ^6.27.0
@@ -29,6 +29,7 @@ overrides:
   "@tootallnate/once": ^2.0.1
   smol-toml: ^1.7.1
   moment: ^2.31.0
+  cross-spawn: ^7.1.0
 onlyBuiltDependencies:
   - esbuild
   - sharp
