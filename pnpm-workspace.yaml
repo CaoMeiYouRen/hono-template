@@ -36,6 +36,8 @@ onlyBuiltDependencies:
   - workerd
 minimumReleaseAgeExclude:
   - commitlint-config-cmyr@1.0.1
+  - '@hono/bun@1.0.3'
+  - hono@5.0.5
 allowBuilds:
   esbuild: true
   sharp: true

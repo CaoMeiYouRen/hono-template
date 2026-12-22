@@ -1,4 +1,4 @@
-import { serveStatic } from 'hono/bun'
+import { serveStatic } from '@hono/bun'
 import { name } from '../package.json'
 import app from './app'
 import { PORT } from './env'

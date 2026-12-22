@@ -4,7 +4,7 @@
   <a href="https://hub.docker.com/r/caomeiyouren/hono-template" target="_blank">
     <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/caomeiyouren/hono-template">
   </a>
-  <img src="https://img.shields.io/badge/node-%3E%3D20-blue.svg" />
+  <img src="https://img.shields.io/badge/node-%3E%3D22.18-blue.svg" />
   <a href="https://github.com/CaoMeiYouRen/hono-template#readme" target="_blank">
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
   </a>
@@ -27,7 +27,7 @@
 ## 📦 依赖要求
 
 
-- node >=20
+- node >=22.18
 
 ## 🚀 部署
 
